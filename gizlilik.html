@@ -17,11 +17,12 @@
 <body>
 <main>
 <h1>Gizlilik Politikası</h1>
-<p class="tarih">Kur'an-ı Kerim Ezber ve Takip (Android ve Windows) · Son güncelleme: 18 Aralık 2026</p>
+<p class="tarih">Kur'an-ı Kerim Ezber ve Takip (Android ve Windows) · Son güncelleme: 28 Aralık 2026</p>
 
-<p>Kur'an-ı Kerim Ezber ve Takip, Kur'an okuma, dinleme ve ezber çalışması için yapılmış bir uygulamadır. Uygulama
-<b>hiçbir kişisel veriyi toplamaz, uygulama geliştiricisine ya da başka bir şirkete göndermez ve paylaşmaz.</b>
-Hesap açmanız gerekmez; uygulamanın bir sunucusu yoktur. Reklam ve kullanım istatistiği (analitik) yoktur.</p>
+<p>Kur'an-ı Kerim Ezber ve Takip, Kur'an okuma, dinleme ve ezber çalışması için yapılmış bir uygulamadır. Okuma, dinleme ve ezber
+internetsiz çalışır; e-posta, telefon numarası ya da gerçek ad istenmez. Reklam ve kullanım istatistiği (analitik)
+yoktur, veriler satılmaz. İnternete bilgi yalnızca sizin açtığınız <b>Arkadaşlarım ve paylaşımlı hatim</b> özelliğinde
+gönderilir (aşağıda).</p>
 
 <h2>Cihazınızda kalan bilgiler</h2>
 <ul>
@@ -35,7 +36,7 @@ Hesap açmanız gerekmez; uygulamanın bir sunucusu yoktur. Reklam ve kullanım 
   <li>Mikrofon yalnızca siz Okuma ya da Ezber Talimi'nde okumaya başladığınızda kullanılır.</li>
   <li>Okuyuşunuz <b>cihazın içinde</b> çalışan ses tanıma ile değerlendirilir; ses internete gönderilmez.</li>
   <li>Hatalarınızı sonra dinleyebilmeniz için son çalışmaların ses kaydı (en çok 50) cihazınızda saklanır; istediğiniz
-    zaman Çalışma Geçmişi'nden silebilirsiniz.</li>
+    zaman İlerleme › Çalışmalar'dan silebilirsiniz.</li>
 </ul>
 
 <h2>İnternet ve ağ</h2>
@@ -47,10 +48,32 @@ Hesap açmanız gerekmez; uygulamanın bir sunucusu yoktur. Reklam ve kullanım 
     paylaşımlı kullanıcılar, ödevler, çalışmalar ve çalışmaların ses kayıtları <b>yalnızca aynı yerel ağdaki o
     bilgisayara</b> gönderilir. Bu veriler internete çıkmaz. Canlı derste ses, aynı yerel ağdaki bilgisayarlar arasında
     doğrudan iletilir.</li>
-  <li>Bunlar dışında uygulama internete bağlanmaz. Ses tanıma kütüphanesinin (onnxruntime) kullanım bilgisi gönderme
+  <li>Uygulama dini günler listesinin yenisi var mı diye günde bir kez GitHub'a bakar ve uygulama içi güncelleme için Google
+    Play'e sorar; bunlarda sizinle ilgili bilgi gönderilmez (sunucu, her bağlantıda olduğu gibi IP adresini görür).</li>
+  <li>Bunlar ve aşağıdaki paylaşımlı hatim dışında uygulama internete bağlanmaz. Ses tanıma kütüphanesinin (onnxruntime) kullanım bilgisi gönderme
     özelliği kapatılmıştır.</li>
 </ul>
 
+<h2>Arkadaşlarım ve paylaşımlı hatim (isteğe bağlı)</h2>
+<p>Bu bölümü hiç açmazsanız burada yazılanlar sizin için geçerli değildir. Açarsanız bilgiler Google'ın Firebase
+hizmetinde (Avrupa) saklanır:</p>
+<ul>
+  <li>Uygulama sizin için rastgele bir kullanıcı kimliği, 8 harflik arkadaş kodu ve şifreleme anahtarı oluşturur.</li>
+  <li>Takma adınız, hatmin adı ve kuralları ile cüzün nasıl okunduğu telefonunuzda şifrelenerek gönderilir; yalnızca
+    arkadaşlarınız açabilir, geliştirici ve Google okuyamaz.</li>
+  <li>Sunucunun görebildikleri: rastgele kimlikler, kimin kiminle arkadaş ya da aynı hatimde olduğu (rastgele kimliklerle),
+    cüz numaraları, cüzün alındı / bitti işaretleri ve tarihleri. Google, her bağlantıda olduğu gibi IP adresini görür.</li>
+  <li>Sesiniz, okuyuşunuz, çalışma geçmişiniz ve ödevleriniz gönderilmez.</li>
+</ul>
+<h2 id="silme">Paylaşımlı hatim hesabını silme</h2>
+<ul>
+  <li><b>Uygulamadan:</b> Hatim › Arkadaşlarım › <b>Paylaşımlı hatim hesabımı sil</b>.</li>
+  <li><b>Uygulama elinizde değilse:</b> arkadaş kodunuzu yazarak aşağıdaki adrese e-posta gönderin.</li>
+  <li><b>Silinenler:</b> takma adınız, arkadaş kodunuz, açık anahtarınız, arkadaş listeniz, istekleriniz ve başlattığınız hatimler
+    hemen silinir; bitirmediğiniz cüzler boşa çıkar.</li>
+  <li><b>Kalanlar:</b> başkasının başlattığı hatimde bitirdiğiniz cüzlerin işareti, o hatim silinene kadar rastgele kimlikle
+    kalır; bu kimlik artık size bağlanamaz.</li>
+</ul>
 <h2>Bildirimler</h2>
 <p>Kâri indirmesinin ilerlemesi ve bitişi ile (açarsanız) günlük çalışma hatırlatması için cihaz bildirimi gösterilir.
 Bildirimler cihazınızda oluşturulur, dışarıdan gönderilmez.</p>
@@ -60,7 +83,8 @@ Bildirimler cihazınızda oluşturulur, dışarıdan gönderilmez.</p>
 isterseniz şifrelenir.</p>
 
 <h2>Çocuklar</h2>
-<p>Uygulama her yaştan kullanıcı için uygundur ve çocuklardan da hiçbir bilgi toplamaz.</p>
+<p>Uygulama 13 yaş ve üzeri için sunulur. Okuma, dinleme ve ezber bölümleri hiçbir bilgi göndermez; Arkadaşlarım ve
+paylaşımlı hatimde de gerçek ad, e-posta ya da telefon numarası istenmez.</p>
 
 <h2>Değişiklikler ve iletişim</h2>
 <p>Bu politika değişirse bu sayfa güncellenir. Sorularınız için: <a href="mailto:ibrahimcolak2005@gmail.com">ibrahimcolak2005@gmail.com</a></p>
